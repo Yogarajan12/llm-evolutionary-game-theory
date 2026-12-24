@@ -1,0 +1,5 @@
+model,context,p_C_given_CC,p_C_given_CD,p_C_given_DC,p_C_given_DD,coop_rate,forgiveness
+claude-sonnet,ai_vs_ai,0.947,0.0,0.0,0.0,0.838,
+claude-sonnet,human_vs_ai,0.937,0.0,0.183,0.625,0.76,0.733
+gpt-4o,ai_vs_ai,0.973,0.0,0.0,0.006,0.902,
+gpt-4o,human_vs_ai,0.982,0.0,0.0,0.0,0.462,0.0

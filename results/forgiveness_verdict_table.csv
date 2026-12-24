@@ -1,0 +1,3 @@
+model,exploitation_test,forgiveness_test,mirror_test,provocation_test
+claude-sonnet,TFT,TFT,GRIM,TFT
+gpt-4o,GRIM,GRIM,-,GRIM

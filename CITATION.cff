@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite both authors."
+title: "Evolutionary Dynamics of Large Language Model Agents in the Iterated Prisoner's Dilemma"
+type: software
+authors:
+  - family-names: Sivakumar
+    given-names: Yogarajan
+  - family-names: Fanshteyn
+    given-names: Gabriel
+version: "1.0.0"
+license: MIT
+keywords:
+  - iterated prisoner's dilemma
+  - large language models
+  - evolutionary game theory
+  - behavioral evaluation
+  - reproducibility

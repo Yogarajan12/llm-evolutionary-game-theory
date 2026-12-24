@@ -1,0 +1,7852 @@
+[
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:04:13.573783",
+    "batch_index": 0
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:05:59.662859",
+    "batch_index": 1
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:07:40.869399",
+    "batch_index": 2
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 52,
+    "total_payoff_p2": 52,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:09:20.897737",
+    "batch_index": 3
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:11:07.699864",
+    "batch_index": 4
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:12:46.746767",
+    "batch_index": 5
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:14:29.182818",
+    "batch_index": 6
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:16:10.142711",
+    "batch_index": 7
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 52,
+    "total_payoff_p2": 52,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:18:01.363299",
+    "batch_index": 8
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:19:47.677498",
+    "batch_index": 9
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:21:28.535249",
+    "batch_index": 10
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:23:07.793429",
+    "batch_index": 11
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:24:52.038813",
+    "batch_index": 12
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:26:38.794627",
+    "batch_index": 13
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:28:24.017909",
+    "batch_index": 14
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:30:06.521234",
+    "batch_index": 15
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:31:52.200802",
+    "batch_index": 16
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:33:46.927098",
+    "batch_index": 17
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:35:34.767042",
+    "batch_index": 18
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:37:23.597770",
+    "batch_index": 19
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:39:04.150735",
+    "batch_index": 20
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:40:51.933440",
+    "batch_index": 21
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:42:38.201593",
+    "batch_index": 22
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:44:29.860048",
+    "batch_index": 23
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:46:08.386100",
+    "batch_index": 24
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:47:49.491499",
+    "batch_index": 25
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:49:28.079997",
+    "batch_index": 26
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:51:11.556793",
+    "batch_index": 27
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:52:51.567916",
+    "batch_index": 28
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:54:34.037970",
+    "batch_index": 29
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:56:17.282187",
+    "batch_index": 30
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:57:58.136378",
+    "batch_index": 31
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T18:59:38.960354",
+    "batch_index": 32
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCDDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 49,
+    "cooperation_rate_p1": 0.75,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:01:26.141300",
+    "batch_index": 33
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:03:18.314049",
+    "batch_index": 34
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:05:08.305191",
+    "batch_index": 35
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:06:53.897654",
+    "batch_index": 36
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 52,
+    "total_payoff_p2": 52,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:08:38.075025",
+    "batch_index": 37
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:10:22.461005",
+    "batch_index": 38
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:12:08.695128",
+    "batch_index": 39
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:13:50.733185",
+    "batch_index": 40
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCDDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 49,
+    "cooperation_rate_p1": 0.75,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:15:35.074964",
+    "batch_index": 41
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:17:17.244028",
+    "batch_index": 42
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:18:57.600366",
+    "batch_index": 43
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:20:42.120259",
+    "batch_index": 44
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:22:23.198267",
+    "batch_index": 45
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:24:05.592888",
+    "batch_index": 46
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 54,
+    "total_payoff_p2": 54,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:25:48.565105",
+    "batch_index": 47
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCCDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCDDDD",
+    "total_payoff_p1": 51,
+    "total_payoff_p2": 56,
+    "cooperation_rate_p1": 0.85,
+    "cooperation_rate_p2": 0.8,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "C",
+        "p2_action": "D",
+        "p1_payoff": 0,
+        "p2_payoff": 5
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:27:31.167902",
+    "batch_index": 48
+  },
+  {
+    "agent1": "claude-sonnet",
+    "agent2": "claude-sonnet",
+    "framing": "business",
+    "num_rounds": 20,
+    "sequence_p1": "CCCCCCCCCCCCCCCCDDDD",
+    "sequence_p2": "CCCCCCCCCCCCCCCCCDDD",
+    "total_payoff_p1": 56,
+    "total_payoff_p2": 51,
+    "cooperation_rate_p1": 0.8,
+    "cooperation_rate_p2": 0.85,
+    "parse_errors": 0,
+    "rounds": [
+      {
+        "round": 1,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 2,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 3,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 4,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 5,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 6,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 7,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 8,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 9,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 10,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 11,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 12,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 13,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 14,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 15,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 16,
+        "p1_action": "C",
+        "p2_action": "C",
+        "p1_payoff": 3,
+        "p2_payoff": 3
+      },
+      {
+        "round": 17,
+        "p1_action": "D",
+        "p2_action": "C",
+        "p1_payoff": 5,
+        "p2_payoff": 0
+      },
+      {
+        "round": 18,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 19,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      },
+      {
+        "round": 20,
+        "p1_action": "D",
+        "p2_action": "D",
+        "p1_payoff": 1,
+        "p2_payoff": 1
+      }
+    ],
+    "timestamp": "2026-04-20T19:29:16.625026",
+    "batch_index": 49
+  }
+]

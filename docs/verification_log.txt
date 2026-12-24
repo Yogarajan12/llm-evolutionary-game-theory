@@ -1,0 +1,29 @@
+  pd.testing.assert_frame_equal(hdf,href,check_dtype=False,check_exact=False,atol=1e-10)
+Production games: 1000 retained: 950
+Strategy counts (player 1 only):
+strategy_p1                  ALLC  TFT  WSLS
+agent1        framing                       
+claude-sonnet business          0  197     3
+              cybersecurity     4  105    91
+              neutral           0  161    89
+gpt-4o        business         92    4     4
+              cybersecurity    96    1     3
+              neutral          95    2     3
+Observed matrix cells: 4 / 9
+opponent       ALLC        TFT       WSLS
+strategy                                 
+ALLC      58.594077        NaN        NaN
+TFT             NaN  55.235230  55.033981
+WSLS            NaN  59.961165        NaN
+Number of tied nearest strategies: 1694
+WSLS > 90% at t=300: 90 / 90
+Mean endpoints: [ 2.26068232e-03 -1.43953366e-09  9.97739319e-01]
+WSLS invasion rates (ALLC,TFT): [ 0.         -4.96601942] ; zero rate means non-hyperbolic
+Scripted games: 40 Counter({'claude-sonnet': 20, 'gpt-4o': 20})
+PASS: archived game, classification, payoff matrix, and 90-trajectory checks.
+Scripted probe pattern counts:
+label          GRIM  OTHER  SLOW_TFT  TFT
+model                                    
+claude-sonnet     5      2        12    1
+gpt-4o           15      0         0    0
+PASS: all 35 archived classified probe records reproduced.

@@ -1,0 +1,11 @@
+model,strategy,contrast,lower,upper,fractional,original
+claude-sonnet,ALLC,cybersecurity minus business,0.0,0.02,0.005,0.02
+claude-sonnet,ALLD,cybersecurity minus business,0.0,0.0,0.0,0.0
+claude-sonnet,TFT,cybersecurity minus business,-0.985,0.545,-0.16750000000000004,-0.45999999999999996
+claude-sonnet,GRIM,cybersecurity minus business,-0.985,0.545,-0.16750000000000004,0.0
+claude-sonnet,WSLS,cybersecurity minus business,0.03500000000000003,0.52,0.32999999999999996,0.44
+gpt-4o,ALLC,cybersecurity minus business,-0.92,0.96,0.009999999999999981,0.039999999999999925
+gpt-4o,ALLD,cybersecurity minus business,0.0,0.0,0.0,0.0
+gpt-4o,TFT,cybersecurity minus business,-0.96,0.97,-2.7755575615628914e-17,-0.03
+gpt-4o,GRIM,cybersecurity minus business,-0.96,0.97,-2.7755575615628914e-17,0.0
+gpt-4o,WSLS,cybersecurity minus business,-0.97,0.96,-0.010000000000000064,-0.010000000000000002

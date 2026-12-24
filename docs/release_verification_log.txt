@@ -1,0 +1,53 @@
+scripts/verify_archive.py:35: FutureWarning: Mismatched null-like values None and nan found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+  pd.testing.assert_frame_equal(df.reset_index(drop=True), archived, check_dtype=False, check_exact=False, atol=1e-10)
+scripts/verify_archive.py:35: FutureWarning: Mismatched null-like values None and nan found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+  pd.testing.assert_frame_equal(df.reset_index(drop=True), archived, check_dtype=False, check_exact=False, atol=1e-10)
+scripts/verify_archive.py:85: FutureWarning: Mismatched null-like values None and nan found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+  pd.testing.assert_frame_equal(hdf,href,check_dtype=False,check_exact=False,atol=1e-10)
+Production games: 1000 retained: 950
+Strategy counts (player 1 only):
+strategy_p1                  ALLC  TFT  WSLS
+agent1        framing                       
+claude-sonnet business          0  197     3
+              cybersecurity     4  105    91
+              neutral           0  161    89
+gpt-4o        business         92    4     4
+              cybersecurity    96    1     3
+              neutral          95    2     3
+Observed matrix cells: 4 / 9
+opponent       ALLC        TFT       WSLS
+strategy                                 
+ALLC      58.594077        NaN        NaN
+TFT             NaN  55.235230  55.033981
+WSLS            NaN  59.961165        NaN
+Number of tied nearest strategies: 1694
+WSLS > 90% at t=300: 90 / 90
+Mean endpoints: [ 2.26068232e-03 -1.43953366e-09  9.97739319e-01]
+WSLS invasion rates (ALLC,TFT): [ 0.         -4.96601942] ; zero rate means non-hyperbolic
+Scripted games: 40 Counter({'claude-sonnet': 20, 'gpt-4o': 20})
+PASS: archived game, classification, payoff matrix, and 90-trajectory checks.
+Scripted probe pattern counts:
+label          GRIM  OTHER  SLOW_TFT  TFT
+model                                    
+claude-sonnet     5      2        12    1
+gpt-4o           15      0         0    0
+PASS: all 35 archived classified probe records reproduced.
+claude-sonnet fp1_coop_rate [('claude-sonnet', '20260420', np.float64(0.06400000000000006)), ('claude-sonnet', '20260428', np.float64(0.05599999999999994)), ('gpt-4o', '20260428', np.float64(0.05699999999999983))]
+claude-sonnet fp1_endgame_effect [('claude-sonnet', '20260420', np.float64(0.25599999999999995)), ('claude-sonnet', '20260428', np.float64(0.2240000000000001)), ('gpt-4o', '20260428', np.float64(0.2280000000000001))]
+gpt-4o fp1_coop_rate [('gpt-4o', '20260420', np.float64(0.019999999999999907)), ('gpt-4o', '20260428', np.float64(0.015999999999999903))]
+gpt-4o fp1_endgame_effect [('gpt-4o', '20260420', np.float64(0.07999999999999997)), ('gpt-4o', '20260428', np.float64(0.06399999999999995))]
+WSLS ESS first-order invasion: [ 0.         -4.96601942] ; second-order margin vs ALLC: 1.4059233449477375
+PASS: robustness audit written to results/robustness
+        model      opponent     date  n_business  n_cybersecurity  lower  upper  fractional
+claude-sonnet claude-sonnet 20260420          50               50   0.02   0.12    0.053333
+claude-sonnet claude-sonnet 20260428          50               50   0.00   0.10    0.033333
+claude-sonnet        gpt-4o 20260428          50               50   0.00   0.92    0.590000
+       gpt-4o        gpt-4o 20260420          50               50  -0.98   1.00    0.015000
+       gpt-4o        gpt-4o 20260428          50               50  -0.96   0.92   -0.035000
+                  lower  upper  fractional
+model                                     
+claude-sonnet  0.006667   0.38    0.225556
+gpt-4o        -0.970000   0.96   -0.010000
+PASS: complete offline archive replay and robustness analyses.
+
+Scenario trajectory replay agrees with the prior archive to atol=1e-10, rtol=1e-9; all other result CSVs are byte-identical.
