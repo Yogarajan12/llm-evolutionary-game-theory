@@ -4,6 +4,8 @@ Yogarajan Sivakumar and Gabriel Fanshteyn · Stevens Institute of Technology · 
 
 **Do LLMs that look cooperative in pairwise games induce the same population dynamics as idealized game-theoretic strategies?**
 
+As large language models are increasingly considered for multi-agent decision-making, their behavior must be understood not only in isolation but also through repeated interactions with other agents. The iterated prisoner's dilemma provides a controlled setting for studying cooperation, reciprocity, retaliation, and sensitivity to contextual framing. This project combines **behavioral evaluation, evolutionary game theory, and robustness analysis** to investigate whether observed action sequences can be meaningfully associated with familiar game-theoretic strategies, and how those associations translate into simulated population dynamics. The broader significance is for trustworthy multi-agent AI: similar observed behaviors need not imply the same underlying strategy, and conclusions about long-run collective outcomes must account for uncertainty in behavioral labels and missing payoff measurements.
+
 This project studies GPT-4o and Claude Sonnet in repeated games, classifies their action trajectories against canonical strategies, constructs a payoff matrix from observed outcomes, and simulates how strategy frequencies change under replicator dynamics. Scripted opponents test whether a model resumes cooperation after a defection.
 
 ## Results at a glance
