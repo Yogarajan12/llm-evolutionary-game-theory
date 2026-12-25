@@ -1,6 +1,6 @@
 # Evolutionary Dynamics of Large Language Model Agents in the Iterated Prisoner's Dilemma
 
-Yogarajan Sivakumar and Gabriel Fanshteyn · Stevens Institute of Technology · AAI 627 research project, 2026
+Yogarajan Sivakumar and Gabriel Fanshteyn · Stevens Institute of Technology · AAI 672 research project, 2026
 
 **Do LLMs that look cooperative in pairwise games induce the same population dynamics as idealized game-theoretic strategies?**
 
